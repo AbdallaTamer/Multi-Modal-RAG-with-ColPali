@@ -1,0 +1,29 @@
+# Python Cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Environments
+.env
+.venv/
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# Byaldi / ColPali Index Storage (Extremely heavy vector databases)
+.byaldi/
+
+# Data and Artifacts (We don't want to push massive downloaded PDFs or dummy files)
+data/
+poppler/
+poppler.zip
+
+# Streamlit config (if you opted out of tracking)
+.streamlit/
+
+# OS generated files
+.DS_Store
+Thumbs.db

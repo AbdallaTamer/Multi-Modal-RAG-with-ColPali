@@ -1,0 +1,10 @@
+colpali-engine
+byaldi
+pdf2image
+streamlit
+transformers
+torch
+google-genai
+Pillow
+requests
+tqdm
